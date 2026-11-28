@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T09:08:33.983051Z",
+  "generated_at": "2026-11-28T13:21:29.120205Z",
   "records": [
     {
       "id": "rss-d46520e4c24abb483ddf",
@@ -4081,6 +4081,28 @@
       "captured": "2026-11-21T17:01:49.228240Z",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NWnpyWGVfcFJ5Qk1EVV9GNHlldldwVWdqN2FTakVNZXVaNnA2WWF1ZHJqTHVCNnhXcmVGbFdYaC1ZaHlFOEZRNEJTazN0ZTlsNG1IVzdzc3NNNXpHcGfSAUtBVV95cUxNOGNwNEVyWUNnZVJ0NmwtdjJrQmJQeVBSY3hZWFRmNUUwYmgwTmJyYnhMS3pIRFNxcjhUaVU3LVdhdEhseERuUElGYlk?oc=5",
       "summary": "回防本命區！蕭美琴站台 陳素月霸氣承諾：65歲以上免健保費必推 ETtoday新聞雲",
+      "category": "健保保費與財務",
+      "topic": "健保保費與財務",
+      "risk": "中",
+      "verification": "待查證",
+      "response": "待評估",
+      "law": "",
+      "stakeholders": "",
+      "linkage": "涉及健保基金收入、保險費負擔及政府預算，需區分基金與公務預算。",
+      "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
+      "note": "",
+      "draft": ""
+    },
+    {
+      "id": "rss-01a46bff8d6b8c7fd922",
+      "title": "不是芭樂票！陳素月晚會闢謠：65歲免健保費任內必推 | 自由電子報",
+      "source": "LINE TODAY",
+      "publisher_feed": "主流媒體相關議題索引",
+      "source_kind": "Google新聞索引",
+      "published": "2026-11-21T12:43:50Z",
+      "captured": "2026-11-28T13:21:29.120205Z",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91WThNai1uRXNQVjZXX0VJdXdIcnhhOGc5NXFYVjNzcGp3clNqLUdwOVNTY2F6M2VBaDZWckRJWU9rVWtJcFhhQkcyNzlETGtMQ2xCa2NR?oc=5",
+      "summary": "不是芭樂票！陳素月晚會闢謠：65歲免健保費任內必推 | 自由電子報 LINE TODAY",
       "category": "健保保費與財務",
       "topic": "健保保費與財務",
       "risk": "中",
@@ -15406,13 +15428,13 @@
     },
     {
       "name": "健保署公告索引",
-      "count": 100,
-      "error": ""
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "立法院相關議案索引",
-      "count": 100,
-      "error": ""
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "勞動與工資政策索引",
@@ -15421,12 +15443,12 @@
     },
     {
       "name": "居留與依親政策索引",
-      "count": 100,
+      "count": 41,
       "error": ""
     },
     {
       "name": "主流媒體相關議題索引",
-      "count": 51,
+      "count": 45,
       "error": ""
     }
   ],
