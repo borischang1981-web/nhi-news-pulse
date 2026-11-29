@@ -1,6 +1,28 @@
 {
-  "generated_at": "2026-11-29T13:22:54.751878Z",
+  "generated_at": "2026-11-29T17:06:09.526192Z",
   "records": [
+    {
+      "id": "rss-2d884543d796bc4e0c31",
+      "title": "設籍本縣未滿6歲幼兒健保費 明年起縣府全額負擔",
+      "source": "馬祖日報",
+      "publisher_feed": "主流媒體相關議題索引",
+      "source_kind": "Google新聞索引",
+      "published": "2026-11-29T16:00:51Z",
+      "captured": "2026-11-29T17:06:09.526192Z",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40UC1xQ2FXM0E2UEJLOW5wQ18zaVJJakt0dVh5RUt0S1pJblE4endwTG1pZTNYUUhnYU5XalFOcTB1bEx6eGpNUk9iZUlWU0JId0g1eFY2eS1FdGUxWHc?oc=5",
+      "summary": "設籍本縣未滿6歲幼兒健保費 明年起縣府全額負擔 馬祖日報",
+      "category": "健保保費與財務",
+      "topic": "兒童健保費補助",
+      "risk": "中",
+      "verification": "待查證",
+      "response": "待評估",
+      "law": "",
+      "stakeholders": "",
+      "linkage": "涉及健保基金收入、保險費負擔及政府預算，需區分基金與公務預算。",
+      "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
+      "note": "",
+      "draft": ""
+    },
     {
       "id": "rss-2adf3e4071a8df4d6db6",
       "title": "南投竹山增2定點臨時托育據點 助家長安心辦事",
@@ -371,6 +393,28 @@
       "law": "",
       "stakeholders": "",
       "linkage": "可能影響家庭收入與政府社福預算；不應推論年金金額直接計入健保投保金額。",
+      "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
+      "note": "",
+      "draft": ""
+    },
+    {
+      "id": "rss-037918ab92f6b1340848",
+      "title": "自費減重、醫美也可能中招！健保署揭5大違規手法快查健康存摺- 生活新聞",
+      "source": "PChome Online 新聞",
+      "publisher_feed": "主流媒體相關議題索引",
+      "source_kind": "Google新聞索引",
+      "published": "2026-11-27T12:51:58Z",
+      "captured": "2026-11-29T17:06:09.526192Z",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRGpJN0UzMjhkNV94Z3NqaHdGbUMyMjNHUzFqcmI2LW5Rem1iQ3lkM0pSaWNXMkxnd1pTTHBqWk1FNVN3U1QwUVBIVk5DQXNuU0RueGt3dlhNT0tEMHk1V0Q5eGNNZzMwcG50Q2J3V1E4OFE1cVFvWUdUZ3VXUHNKRHFDaEJNWWtI?oc=5",
+      "summary": "自費減重、醫美也可能中招！健保署揭5大違規手法快查健康存摺- 生活新聞 PChome Online 新聞",
+      "category": "健保資料與資訊安全",
+      "topic": "健保資料治理",
+      "risk": "中",
+      "verification": "待查證",
+      "response": "待評估",
+      "law": "",
+      "stakeholders": "",
+      "linkage": "可能涉及資料使用目的、個資及跨系統介接；需區分身分驗證與資料利用。",
       "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
       "note": "",
       "draft": ""
@@ -16132,27 +16176,27 @@
     },
     {
       "name": "健保署公告索引",
-      "count": 100,
+      "count": 66,
       "error": ""
     },
     {
       "name": "立法院相關議案索引",
-      "count": 100,
+      "count": 52,
       "error": ""
     },
     {
       "name": "勞動與工資政策索引",
-      "count": 100,
+      "count": 56,
       "error": ""
     },
     {
       "name": "居留與依親政策索引",
-      "count": 100,
+      "count": 42,
       "error": ""
     },
     {
       "name": "主流媒體相關議題索引",
-      "count": 100,
+      "count": 45,
       "error": ""
     }
   ],
