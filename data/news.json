@@ -1,6 +1,50 @@
 {
-  "generated_at": "2026-11-29T05:23:12.609501Z",
+  "generated_at": "2026-11-29T09:08:03.668288Z",
   "records": [
+    {
+      "id": "rss-2adf3e4071a8df4d6db6",
+      "title": "南投竹山增2定點臨時托育據點 助家長安心辦事",
+      "source": "中央社地方",
+      "publisher_feed": "中央社地方",
+      "source_kind": "新聞RSS",
+      "published": "2026-11-29T08:41:17Z",
+      "captured": "2026-11-29T09:08:03.668288Z",
+      "url": "https://www.cna.com.tw/news/aloc/202611290117.aspx",
+      "summary": "（中央社記者蕭博陽南投縣29日電）南投縣政府在竹山鎮增設2處定點臨時托育服務據點，今年9月起試營運，今天正式揭牌，服務對象為滿6個月至6歲（含）嬰幼兒，讓臨時需要辦事、就醫、喘息等家長安心送托小孩。",
+      "category": "地方補助",
+      "topic": "地方補助",
+      "risk": "低",
+      "verification": "待查證",
+      "response": "待評估",
+      "law": "",
+      "stakeholders": "",
+      "linkage": "需釐清中央與地方保費補助權責、對象及是否已正式實施。",
+      "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
+      "note": "",
+      "draft": ""
+    },
+    {
+      "id": "rss-e4d137c29fd2437d89da",
+      "title": "提升到院前醫療急救品質 新北消防團隊獲金梧桐獎",
+      "source": "中央社地方",
+      "publisher_feed": "中央社地方",
+      "source_kind": "新聞RSS",
+      "published": "2026-11-29T08:37:15Z",
+      "captured": "2026-11-29T09:08:03.668288Z",
+      "url": "https://www.cna.com.tw/news/aloc/202611290116.aspx",
+      "summary": "（中央社記者黃旭昇新北29日電）新北市消防局板橋中隊「高階救護機動支援隊」，獲台灣急診醫學會EMS金梧桐獎團體獎，肯定團隊在緊急醫療救護、教育訓練及品質管理的貢獻，今天在台中市中山醫學大學受獎。",
+      "category": "醫療人力與醫院",
+      "topic": "醫療人力與醫院",
+      "risk": "低",
+      "verification": "待查證",
+      "response": "待評估",
+      "law": "",
+      "stakeholders": "",
+      "linkage": "醫事人力與院所經營可能影響醫療可近性及支付需求，不等於健保支付已調整。",
+      "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
+      "note": "",
+      "draft": ""
+    },
     {
       "id": "rss-7295aa093b78e0e50c19",
       "title": "同樣月入5萬，健保費竟差一倍！公司加保785元、工會1570元 關鍵是這個",
@@ -143,6 +187,28 @@
       "captured": "2026-11-29T01:34:03.434523Z",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcEJFclAyMHhiREVyY25TcHNFX2NRUzFNNlhtSk9jUi1TSV9rTzdYYUhCQjQ0UjdTcDcxT29mVDJIMGc0MnFPV1o5d2FMWWlfR1NoclJ3UnI0Q012MjQwcnI5cHJ6RFktLUNyeTF4X3lCOHpFZzlIc29lNVUwZDJvZS1nMlltekU4UXdRakdR?oc=5",
       "summary": "健保核退不是實支實付！10萬帳單只退4,024元？專家說話了- 房產新聞 PChome Online新聞",
+      "category": "其他政策",
+      "topic": "其他政策",
+      "risk": "中",
+      "verification": "待查證",
+      "response": "待評估",
+      "law": "",
+      "stakeholders": "",
+      "linkage": "需查閱原始內容，再評估是否連動健保制度。",
+      "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
+      "note": "",
+      "draft": ""
+    },
+    {
+      "id": "rss-823b2d112ec4aab475bb",
+      "title": "健保核退不是實支實付！10萬帳單只退4,024元？專家說話了- 房產新聞",
+      "source": "PChome Online 新聞",
+      "publisher_feed": "主流媒體相關議題索引",
+      "source_kind": "Google新聞索引",
+      "published": "2026-11-29T00:00:00Z",
+      "captured": "2026-11-29T09:08:03.668288Z",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcEJFclAyMHhiREVyY25TcHNFX2NRUzFNNlhtSk9jUi1TSV9rTzdYYUhCQjQ0UjdTcDcxT29mVDJIMGc0MnFPV1o5d2FMWWlfR1NoclJ3UnI0Q012MjQwcnI5cHJ6RFktLUNyeTF4X3lCOHpFZzlIc29lNVUwZDJvZS1nMlltekU4UXdRakdR?oc=5",
+      "summary": "健保核退不是實支實付！10萬帳單只退4,024元？專家說話了- 房產新聞 PChome Online 新聞",
       "category": "其他政策",
       "topic": "其他政策",
       "risk": "中",
@@ -16066,27 +16132,27 @@
     },
     {
       "name": "健保署公告索引",
-      "count": 70,
+      "count": 58,
       "error": ""
     },
     {
       "name": "立法院相關議案索引",
-      "count": 53,
+      "count": 51,
       "error": ""
     },
     {
       "name": "勞動與工資政策索引",
-      "count": 100,
+      "count": 63,
       "error": ""
     },
     {
       "name": "居留與依親政策索引",
-      "count": 100,
+      "count": 41,
       "error": ""
     },
     {
       "name": "主流媒體相關議題索引",
-      "count": 100,
+      "count": 45,
       "error": ""
     }
   ],
