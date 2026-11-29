@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:08:03.668288Z",
+  "generated_at": "2026-11-29T13:22:54.751878Z",
   "records": [
     {
       "id": "rss-2adf3e4071a8df4d6db6",
@@ -41,6 +41,28 @@
       "law": "",
       "stakeholders": "",
       "linkage": "醫事人力與院所經營可能影響醫療可近性及支付需求，不等於健保支付已調整。",
+      "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
+      "note": "",
+      "draft": ""
+    },
+    {
+      "id": "rss-8d494a4671964625bbc0",
+      "title": "喬州健保費暴漲 1婦女月費從700元飆至2900元",
+      "source": "世界新聞網",
+      "publisher_feed": "主流媒體相關議題索引",
+      "source_kind": "Google新聞索引",
+      "published": "2026-11-29T06:05:00Z",
+      "captured": "2026-11-29T13:22:54.751878Z",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wZWRCdkUzYVVwZjlaV1kzXzgzQ3BHcTRIa2RKVnZhSmtFcEs3ZWRQeUdTcl91QnpyMmI5MlByeHkzQ1AtUnRzREtydE1BdGM2bm5WcUZqekhtLVhzdmtOZ0JQbk96ZHfSAWdBVV95cUxPcGVkQnZFM2FVcGY5WldZM184M0NwR3E0SGtkSlZ2YUprRXBLN2VkUHlHU3JfdUJ6cjJiOTJQcnh5M0NQLVJ0c0RLcnRNQXRjNm5uVnFGanpIbS1Yc3ZrTmdCUG5PemR3?oc=5",
+      "summary": "喬州健保費暴漲 1婦女月費從700元飆至2900元 世界新聞網",
+      "category": "健保保費與財務",
+      "topic": "健保保費與財務",
+      "risk": "中",
+      "verification": "待查證",
+      "response": "待評估",
+      "law": "",
+      "stakeholders": "",
+      "linkage": "涉及健保基金收入、保險費負擔及政府預算，需區分基金與公務預算。",
       "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
       "note": "",
       "draft": ""
@@ -16060,28 +16082,6 @@
       "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
       "note": "",
       "draft": ""
-    },
-    {
-      "id": "rss-52255d97bf21ed576821",
-      "title": "「老人福利法第二十二條條文修正草案」，請審議案。",
-      "source": "立法院議事暨公報資訊網",
-      "publisher_feed": "立法院相關議案索引",
-      "source_kind": "Google新聞索引",
-      "published": "2026-09-30T10:25:19Z",
-      "captured": "2026-11-19T17:20:32.108957Z",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0UkJWbU1LRTlqZjRhRW5SVkFnYlg3elpNMElqYW1JSUpPZlI3UkpSYVVLS1U3Qm8wYVZlNzFzWG5Yc3hiZ2t5Ym1MeFA0MzRWN2pjWnFIaG5iY0ZpYk9XWG1NX2Z2UQ?oc=5",
-      "summary": "「老人福利法第二十二條條文修正草案」，請審議案。 立法院議事暨公報資訊網",
-      "category": "高齡與長照",
-      "topic": "老人福利法第22條修法",
-      "risk": "低",
-      "verification": "待查證",
-      "response": "待評估",
-      "law": "",
-      "stakeholders": "",
-      "linkage": "可能影響醫療利用、長照與健保給付的分工，以及高齡人口資源配置。",
-      "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
-      "note": "",
-      "draft": ""
     }
   ],
   "source_status": [
@@ -16132,27 +16132,27 @@
     },
     {
       "name": "健保署公告索引",
-      "count": 58,
+      "count": 100,
       "error": ""
     },
     {
       "name": "立法院相關議案索引",
-      "count": 51,
+      "count": 100,
       "error": ""
     },
     {
       "name": "勞動與工資政策索引",
-      "count": 63,
+      "count": 100,
       "error": ""
     },
     {
       "name": "居留與依親政策索引",
-      "count": 41,
+      "count": 100,
       "error": ""
     },
     {
       "name": "主流媒體相關議題索引",
-      "count": 45,
+      "count": 100,
       "error": ""
     }
   ],
