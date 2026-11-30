@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:21:45.280896Z",
+  "generated_at": "2026-11-30T21:04:34.004212Z",
   "records": [
     {
       "id": "rss-ae162e410a6534354646",
@@ -17083,13 +17083,13 @@
     },
     {
       "name": "立法院相關議案索引",
-      "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "count": 51,
+      "error": ""
     },
     {
       "name": "勞動與工資政策索引",
-      "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "count": 63,
+      "error": ""
     },
     {
       "name": "居留與依親政策索引",
@@ -17098,7 +17098,7 @@
     },
     {
       "name": "主流媒體相關議題索引",
-      "count": 100,
+      "count": 35,
       "error": ""
     }
   ],
