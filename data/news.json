@@ -1,6 +1,50 @@
 {
-  "generated_at": "2026-12-01T14:26:43.529880Z",
+  "generated_at": "2026-12-01T18:15:47.217358Z",
   "records": [
+    {
+      "id": "rss-7ad67670d7761de65b34",
+      "title": "新北新莊建案工安意外3死 建商經理等3人交保",
+      "source": "中央社社會",
+      "publisher_feed": "中央社社會",
+      "source_kind": "新聞RSS",
+      "published": "2026-12-01T15:10:02Z",
+      "captured": "2026-12-01T18:15:47.217358Z",
+      "url": "https://www.cna.com.tw/news/asoc/202612010357.aspx",
+      "summary": "（中央社記者曹亞沿新北1日）新北市新莊老街一處建案昨天施工不慎，導致鄰屋磚牆大片倒塌，3名工人當場遭活埋死亡。新北地檢署複訊後，依過失致死罪諭知建設公司江姓經理、周姓工地主任等3人交保。",
+      "category": "其他政策",
+      "topic": "其他政策",
+      "risk": "低",
+      "verification": "待查證",
+      "response": "待評估",
+      "law": "",
+      "stakeholders": "",
+      "linkage": "需查閱原始內容，再評估是否連動健保制度。",
+      "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
+      "note": "",
+      "draft": ""
+    },
+    {
+      "id": "rss-26c889b82bc222d318e1",
+      "title": "泰國代表文那隆將離任：台灣永遠在心中占有特殊地位",
+      "source": "中央社政治",
+      "publisher_feed": "中央社政治",
+      "source_kind": "新聞RSS",
+      "published": "2026-12-01T14:39:51Z",
+      "captured": "2026-12-01T18:15:47.217358Z",
+      "url": "https://www.cna.com.tw/news/aipl/202612010353.aspx",
+      "summary": "（中央社記者楊堯茹台北1日電）泰國國慶酒會今晚登場，泰國貿易經濟辦事處代表文那隆表示，泰台夥伴關係已拓展至各層面，尤其任內見證經貿合作蓬勃成長，今年更將合作推進到智慧醫療與智慧農業；即將任滿離任的他說，派駐台灣是職涯最具意義的時光之一，台灣將永遠在心中占有特殊地位。",
+      "category": "其他政策",
+      "topic": "其他政策",
+      "risk": "低",
+      "verification": "待查證",
+      "response": "待評估",
+      "law": "",
+      "stakeholders": "",
+      "linkage": "需查閱原始內容，再評估是否連動健保制度。",
+      "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
+      "note": "",
+      "draft": ""
+    },
     {
       "id": "rss-3d5edd5023a08683c97b",
       "title": "勞動部第23屆金展獎表揚33家績優單位 首設就業支持組深化職場共融",
@@ -3231,6 +3275,28 @@
       "law": "",
       "stakeholders": "",
       "linkage": "薪資、受僱身分及最低工資調整可能連動投保金額及保費負擔。",
+      "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
+      "note": "",
+      "draft": ""
+    },
+    {
+      "id": "rss-bf5168fc913ab9e9a22d",
+      "title": "全民健康保險",
+      "source": "健康存摺",
+      "publisher_feed": "健保署公告索引",
+      "source_kind": "Google新聞索引",
+      "published": "2026-11-25T16:26:17Z",
+      "captured": "2026-12-01T18:15:47.217358Z",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXYUJZNi1OSlFMUlU5YXFjSTVrOXUtOTlhM2VFaTdJZGdZaEU1Qkpmbmcxdktrcmg0WTBMUUpNMlNZOHZCa3lKNXpha0ZHeUtjNllENmctdEpFdk5xbVExUXNKTTk3WVdu?oc=5",
+      "summary": "全民健康保險 健康存摺",
+      "category": "健保資料與資訊安全",
+      "topic": "健保資料治理",
+      "risk": "中",
+      "verification": "待查證",
+      "response": "待評估",
+      "law": "",
+      "stakeholders": "",
+      "linkage": "可能涉及資料使用目的、個資及跨系統介接；需區分身分驗證與資料利用。",
       "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
       "note": "",
       "draft": ""
@@ -16216,6 +16282,28 @@
       "draft": ""
     },
     {
+      "id": "rss-ee0d608e377543c059cf",
+      "title": "影／盧秀燕：行政院不副署老人健保補助 江啟臣對手不敢違背黨中央",
+      "source": "UDN",
+      "publisher_feed": "主流媒體相關議題索引",
+      "source_kind": "Google新聞索引",
+      "published": "2026-11-07T08:00:00Z",
+      "captured": "2026-12-01T18:15:47.217358Z",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxZmo1aE5iSlowdVoxckRWOGhQblhaWUxzNVdsX1JOZUY4LWJvQUEzWWxTOThzMWZfSmw1TFFmdFJWNXJGbzdSN1diSnJFZTFVODk00gFYQVVfeXFMUGFMdU1kTFFyd0ZhRF9nbXo3Vm81Wm5oQzQzamRhQXBZbFpoall0T2pwZFp2b2h3OWMxTVRtOUpEaDZvYmRFV2hLMlEzalNicW5CcVQ1UUxYaQ?oc=5",
+      "summary": "影／盧秀燕：行政院不副署老人健保補助 江啟臣對手不敢違背黨中央 UDN",
+      "category": "高齡與長照",
+      "topic": "高齡與長照",
+      "risk": "高",
+      "verification": "待查證",
+      "response": "待評估",
+      "law": "",
+      "stakeholders": "",
+      "linkage": "可能影響醫療利用、長照與健保給付的分工，以及高齡人口資源配置。",
+      "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
+      "note": "",
+      "draft": ""
+    },
+    {
       "id": "rss-583d05f60de79222396c",
       "title": "全民健康保險基金、管制藥品製藥工廠作業基金116年度預算評估報告",
       "source": "立法院全球資訊網",
@@ -18112,7 +18200,7 @@
     },
     {
       "name": "健保署公告索引",
-      "count": 100,
+      "count": 71,
       "error": ""
     },
     {
@@ -18122,17 +18210,17 @@
     },
     {
       "name": "勞動與工資政策索引",
-      "count": 100,
+      "count": 62,
       "error": ""
     },
     {
       "name": "居留與依親政策索引",
-      "count": 100,
+      "count": 45,
       "error": ""
     },
     {
       "name": "主流媒體相關議題索引",
-      "count": 35,
+      "count": 100,
       "error": ""
     }
   ],
