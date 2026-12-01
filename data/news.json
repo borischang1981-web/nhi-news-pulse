@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:52:54.695903Z",
+  "generated_at": "2026-12-01T14:26:43.529880Z",
   "records": [
     {
       "id": "rss-3d5edd5023a08683c97b",
@@ -33,6 +33,50 @@
       "captured": "2026-12-01T10:52:54.695903Z",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zWm1LSmE3SnRQWlR4c1ExV0RxT2lYXzFFNTRsaTNUNlFucjVZVmZZcHVJOHlVd3dxWDE3LTVzb1ZXWE5YSFJGVXdkLXItX2xHaEZ5Q3dtS3pjd9IBX0FVX3lxTE1kb3h3NGpDWWRRVmctcU9kUEV0RE4xTUFjemNYem5wMVNvX1dvMDhhVWxnbmJvd3BkMkl4UU43QnBzdTYyNlVUWThSaDZiSmNrc3U2Z1JMdGM2bUVyOERJ?oc=5",
       "summary": "亞洲準譯8日登錄興櫃 拚2029年納入日本健保給付 經濟日報",
+      "category": "其他政策",
+      "topic": "其他政策",
+      "risk": "中",
+      "verification": "待查證",
+      "response": "待評估",
+      "law": "",
+      "stakeholders": "",
+      "linkage": "需查閱原始內容，再評估是否連動健保制度。",
+      "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
+      "note": "",
+      "draft": ""
+    },
+    {
+      "id": "rss-d3212c433d1ac43ace6e",
+      "title": "違法進用大姑圖利薪資 前海科館長陳素芬遭判刑",
+      "source": "中央社社會",
+      "publisher_feed": "中央社社會",
+      "source_kind": "新聞RSS",
+      "published": "2026-12-01T09:36:27Z",
+      "captured": "2026-12-01T14:26:43.529880Z",
+      "url": "https://www.cna.com.tw/news/asoc/202612010262.aspx",
+      "summary": "（中央社記者王朝鈺基隆1日電）前海科館長陳素芬違法進用大姑廖女，圖利廖女薪資，基隆法院今天判處陳素芬2年徒刑，褫奪公權2年。緩刑4年，並向公庫支付30萬元，提供180小時義務勞務，緩刑期間交付保護管束。",
+      "category": "其他政策",
+      "topic": "其他政策",
+      "risk": "高",
+      "verification": "待查證",
+      "response": "待評估",
+      "law": "",
+      "stakeholders": "",
+      "linkage": "需查閱原始內容，再評估是否連動健保制度。",
+      "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
+      "note": "",
+      "draft": ""
+    },
+    {
+      "id": "rss-0e8a69b95fa73536e4b8",
+      "title": "亞洲準譯8日登錄興櫃拚2029年納入日本健保給付| 證券",
+      "source": "中央社 CNA",
+      "publisher_feed": "主流媒體相關議題索引",
+      "source_kind": "Google新聞索引",
+      "published": "2026-12-01T09:32:00Z",
+      "captured": "2026-12-01T14:26:43.529880Z",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14RmNXNnVLNUFCdURscVExZWdyWkVHb3Y3QmFNdW5RTkU3bHZiZGhIbVQtNElSRnBfT1FCZUItVkNEMWNuNkNVSWI0dWRTSmNuN0h3cmRVelUyLXpaU2c?oc=5",
+      "summary": "亞洲準譯8日登錄興櫃拚2029年納入日本健保給付| 證券 中央社 CNA",
       "category": "其他政策",
       "topic": "其他政策",
       "risk": "中",
@@ -1815,6 +1859,28 @@
       "captured": "2026-11-29T09:08:03.668288Z",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcEJFclAyMHhiREVyY25TcHNFX2NRUzFNNlhtSk9jUi1TSV9rTzdYYUhCQjQ0UjdTcDcxT29mVDJIMGc0MnFPV1o5d2FMWWlfR1NoclJ3UnI0Q012MjQwcnI5cHJ6RFktLUNyeTF4X3lCOHpFZzlIc29lNVUwZDJvZS1nMlltekU4UXdRakdR?oc=5",
       "summary": "健保核退不是實支實付！10萬帳單只退4,024元？專家說話了- 房產新聞 PChome Online 新聞",
+      "category": "其他政策",
+      "topic": "其他政策",
+      "risk": "中",
+      "verification": "待查證",
+      "response": "待評估",
+      "law": "",
+      "stakeholders": "",
+      "linkage": "需查閱原始內容，再評估是否連動健保制度。",
+      "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
+      "note": "",
+      "draft": ""
+    },
+    {
+      "id": "rss-d3036c99e60b92fd6e4f",
+      "title": ": NHI-健保事前審查-身體部位 - TTL Representation",
+      "source": "nhicore.nhi.gov.tw",
+      "publisher_feed": "健保署公告索引",
+      "source_kind": "Google新聞索引",
+      "published": "2026-11-28T22:04:08Z",
+      "captured": "2026-12-01T14:26:43.529880Z",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oMUxyenlSUU84RDl0TFlCU3lVMVU2TUdPX3VUdldxLWE3ZTVhMENmNlpHbUVvRXlnN1djcW4zanUxMnRlSkxfUjVOSWJFRFFTbHd3d0FEeVY3UWw3d2taYk05T2ZFeUVoa3NjdzFFUC00bHlfeS15UUJB?oc=5",
+      "summary": ": NHI-健保事前審查-身體部位 - TTL Representation nhicore.nhi.gov.tw",
       "category": "其他政策",
       "topic": "其他政策",
       "risk": "中",
@@ -14808,6 +14874,28 @@
       "draft": ""
     },
     {
+      "id": "rss-55d7915f570006a43fee",
+      "title": "FHIR Profiles及Extensions - 臺灣健保事前審查實作指引v1.3.0",
+      "source": "nhicore.nhi.gov.tw",
+      "publisher_feed": "健保署公告索引",
+      "source_kind": "Google新聞索引",
+      "published": "2026-11-12T19:46:12Z",
+      "captured": "2026-12-01T14:26:43.529880Z",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52emtPM2dGektYM0dwOUVuckRVUUl2MEtMb1EwdUlFZW1LdzhFUXZqb1ZDd0l1Ykpaa2xLdVFSWGxIVWc0b3FtRDlhbG1OUlJiLUZ5T2dESmJYZzJBMTY1RmFxc2Y1TnVtNFRNZDVwdVBkME0?oc=5",
+      "summary": "FHIR Profiles及Extensions - 臺灣健保事前審查實作指引v1.3.0 nhicore.nhi.gov.tw",
+      "category": "其他政策",
+      "topic": "其他政策",
+      "risk": "中",
+      "verification": "待查證",
+      "response": "待評估",
+      "law": "",
+      "stakeholders": "",
+      "linkage": "需查閱原始內容，再評估是否連動健保制度。",
+      "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
+      "note": "",
+      "draft": ""
+    },
+    {
       "id": "rss-dc7ea9afc8b38030eaad",
       "title": "「兒童及少年福利與權益保障法第二十七條條文修正草案」，請審議案。",
       "source": "立法院議事暨公報資訊網",
@@ -18024,17 +18112,17 @@
     },
     {
       "name": "健保署公告索引",
-      "count": 65,
+      "count": 100,
       "error": ""
     },
     {
       "name": "立法院相關議案索引",
-      "count": 51,
+      "count": 52,
       "error": ""
     },
     {
       "name": "勞動與工資政策索引",
-      "count": 63,
+      "count": 100,
       "error": ""
     },
     {
@@ -18044,7 +18132,7 @@
     },
     {
       "name": "主流媒體相關議題索引",
-      "count": 36,
+      "count": 35,
       "error": ""
     }
   ],
