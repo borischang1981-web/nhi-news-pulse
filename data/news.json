@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:40:46.555101Z",
+  "generated_at": "2026-12-03T18:15:31.479683Z",
   "records": [
     {
       "id": "rss-04da9fbceaea85f5521d",
@@ -209,6 +209,28 @@
       "captured": "2026-12-03T10:55:22.994323Z",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92Tk9FQTVhZU9ud2RiN0p2bTF6MF9rVVExOFMwQXVHdjBqQlBwdVp5Ti1HQ1RSUFN6OEdLQ2Jia2NNNHlLMDFXOF9qTV9hOEgt0gFWQVVfeXFMTVEwWDlpbDJYTUdGa2RydjlUdDJmNVQwR2dQVkhtTTdUaV9pTjA0M29seURWZFR2cTNCaFE0VUdSYU11VFFZY3pvQUIxMWd3dDBWSnhvVkE?oc=5",
       "summary": "妊娠糖尿病產後仍有風險…健保給付延長追蹤3年 估1.4萬人受惠 UDN",
+      "category": "其他政策",
+      "topic": "其他政策",
+      "risk": "中",
+      "verification": "待查證",
+      "response": "待評估",
+      "law": "",
+      "stakeholders": "",
+      "linkage": "需查閱原始內容，再評估是否連動健保制度。",
+      "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
+      "note": "",
+      "draft": ""
+    },
+    {
+      "id": "rss-d1063b22464b23b6acdf",
+      "title": "妊娠糖尿病產後仍有風險…健保給付延長追蹤3年 估1.4萬人受惠",
+      "source": "udn",
+      "publisher_feed": "主流媒體相關議題索引",
+      "source_kind": "Google新聞索引",
+      "published": "2026-12-03T08:51:06Z",
+      "captured": "2026-12-03T18:15:31.479683Z",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92Tk9FQTVhZU9ud2RiN0p2bTF6MF9rVVExOFMwQXVHdjBqQlBwdVp5Ti1HQ1RSUFN6OEdLQ2Jia2NNNHlLMDFXOF9qTV9hOEgt0gFWQVVfeXFMTVEwWDlpbDJYTUdGa2RydjlUdDJmNVQwR2dQVkhtTTdUaV9pTjA0M29seURWZFR2cTNCaFE0VUdSYU11VFFZY3pvQUIxMWd3dDBWSnhvVkE?oc=5",
+      "summary": "妊娠糖尿病產後仍有風險…健保給付延長追蹤3年 估1.4萬人受惠 udn",
       "category": "其他政策",
       "topic": "其他政策",
       "risk": "中",
@@ -17756,6 +17778,28 @@
       "draft": ""
     },
     {
+      "id": "rss-9cda5af2bfb01700af18",
+      "title": "台中決戰…老人健保補助 藍綠交鋒",
+      "source": "udn",
+      "publisher_feed": "主流媒體相關議題索引",
+      "source_kind": "Google新聞索引",
+      "published": "2026-11-09T08:00:00Z",
+      "captured": "2026-12-03T18:15:31.479683Z",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5STEYxNTNaYk4yQk43VnVjMjRyR2lHUmZkWkNrTThPX3FhaXRXUmhFaDhGVHMtbVVCXzBMcFJWVTBMbXZsUWZKMGVlT0k2T1hRZDVn0gFYQVVfeXFMTzZQNlVVYUlhWHZxenpsXzJZcE1wWUR6R0NWTlhzdS1GX01vQkllLWFkaGQzazVBb3FBelFGQU1WbC15OFVWZVJDQkVhdlMzakh4QjhBbkc0cQ?oc=5",
+      "summary": "台中決戰…老人健保補助 藍綠交鋒 udn",
+      "category": "高齡與長照",
+      "topic": "高齡與長照",
+      "risk": "中",
+      "verification": "待查證",
+      "response": "待評估",
+      "law": "",
+      "stakeholders": "",
+      "linkage": "可能影響醫療利用、長照與健保給付的分工，以及高齡人口資源配置。",
+      "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
+      "note": "",
+      "draft": ""
+    },
+    {
       "id": "rss-22a14b9b2cff3a5d16ae",
       "title": "長者健保費補助怎麼做？藥界籲兼顧世代公平與健保永續",
       "source": "健康醫療網",
@@ -20598,12 +20642,12 @@
     },
     {
       "name": "健保署公告索引",
-      "count": 100,
+      "count": 74,
       "error": ""
     },
     {
       "name": "立法院相關議案索引",
-      "count": 100,
+      "count": 52,
       "error": ""
     },
     {
@@ -20618,7 +20662,7 @@
     },
     {
       "name": "主流媒體相關議題索引",
-      "count": 45,
+      "count": 100,
       "error": ""
     }
   ],
