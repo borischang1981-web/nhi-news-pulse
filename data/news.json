@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T17:20:54.515341Z",
+  "generated_at": "2026-12-04T21:08:26.890616Z",
   "records": [
     {
       "id": "rss-5126054fb8467dc63f00",
@@ -2219,6 +2219,28 @@
       "law": "",
       "stakeholders": "",
       "linkage": "可能涉及藥物給付條件、事前審查及健保財務，須核對正式支付公告。",
+      "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
+      "note": "",
+      "draft": ""
+    },
+    {
+      "id": "rss-0f3d115fe659a8ec0e24",
+      "title": ": 電子處方箋-處方內容-無健保代碼自費藥物 - JSON Representation",
+      "source": "nhicore.nhi.gov.tw",
+      "publisher_feed": "健保署公告索引",
+      "source_kind": "Google新聞索引",
+      "published": "2026-12-02T08:00:00Z",
+      "captured": "2026-12-04T21:08:26.890616Z",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTVQ4V29vcWM3Zzg5OFVUQm93R0tJVFVGMXRuQ3Fkb1VFYWU1bjVzTzFWdjBJcDRmM2o5TV9YaUQ0dzVXLWpXUXRMa1dZNWctdGo5eVNndHFMYnBfWHZOS3dMY29OaWpzZUtJZGx3ZWlOQlFkQ2lfdGtiVXQ5S2xBSndlZUFBdw?oc=5",
+      "summary": ": 電子處方箋-處方內容-無健保代碼自費藥物 - JSON Representation nhicore.nhi.gov.tw",
+      "category": "健保資料與資訊安全",
+      "topic": "健保資料治理",
+      "risk": "中",
+      "verification": "待查證",
+      "response": "待評估",
+      "law": "",
+      "stakeholders": "",
+      "linkage": "可能涉及資料使用目的、個資及跨系統介接；需區分身分驗證與資料利用。",
       "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
       "note": "",
       "draft": ""
@@ -20858,6 +20880,28 @@
       "draft": ""
     },
     {
+      "id": "rss-49b58269230981d40c4e",
+      "title": "65歲免健保費誰買單？400億財源、世代公平掀論戰 前健保署長、醫界點出制度隱憂",
+      "source": "信傳媒",
+      "publisher_feed": "主流媒體相關議題索引",
+      "source_kind": "Google新聞索引",
+      "published": "2026-10-30T07:00:00Z",
+      "captured": "2026-12-04T21:08:26.890616Z",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lcnl6QUp0djVlaTVrT01Ma2FpVTFmNmt1NFQ3amhSa0FXNnA4ZXNVbG1BLXlIVW1NYlByQ2hnalJQZG56SWVBSzJVZWFjUkhkTjB0YzdLaS1mQQ?oc=5",
+      "summary": "65歲免健保費誰買單？400億財源、世代公平掀論戰 前健保署長、醫界點出制度隱憂 信傳媒",
+      "category": "健保保費與財務",
+      "topic": "健保保費與財務",
+      "risk": "中",
+      "verification": "待查證",
+      "response": "待評估",
+      "law": "",
+      "stakeholders": "",
+      "linkage": "涉及健保基金收入、保險費負擔及政府預算，需區分基金與公務預算。",
+      "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
+      "note": "",
+      "draft": ""
+    },
+    {
       "id": "rss-03584d30bedcd9c496e9",
       "title": "陳國樑／長者健保補助 別吵錯重點",
       "source": "UDN",
@@ -21364,6 +21408,28 @@
       "draft": ""
     },
     {
+      "id": "rss-0e957e67ed0db8f588f5",
+      "title": "長者有條件免健保費三讀石崇良憂：絕非健康平權- 生活",
+      "source": "華視新聞網",
+      "publisher_feed": "主流媒體相關議題索引",
+      "source_kind": "Google新聞索引",
+      "published": "2026-10-17T07:00:00Z",
+      "captured": "2026-12-04T21:08:26.890616Z",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLNk1PLS1QcDVEdy1BWDNTZk9tdjM2LTJoYVJPNkRtQzZrVU5xdzdCMkgxMzdGbXVubWZVVlZCT0gxdGxHSWljMUNVT2g3UEYyeDVqWGF3T1dvUEdrT0wtOTJPeXEyR3VJRGJ2bQ?oc=5",
+      "summary": "長者有條件免健保費三讀石崇良憂：絕非健康平權- 生活 華視新聞網",
+      "category": "健保保費與財務",
+      "topic": "健保保費與財務",
+      "risk": "中",
+      "verification": "待查證",
+      "response": "待評估",
+      "law": "",
+      "stakeholders": "",
+      "linkage": "涉及健保基金收入、保險費負擔及政府預算，需區分基金與公務預算。",
+      "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
+      "note": "",
+      "draft": ""
+    },
+    {
       "id": "rss-2a104f3b3148fdd4f8e1",
       "title": "修《老人福利法》卻不管財源，現在經濟好，不代表可以亂花錢，藍白的修法邏輯就是敗家子的行為！",
       "source": "立法院全球資訊網",
@@ -21381,6 +21447,28 @@
       "law": "",
       "stakeholders": "",
       "linkage": "可能影響醫療利用、長照與健保給付的分工，以及高齡人口資源配置。",
+      "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
+      "note": "",
+      "draft": ""
+    },
+    {
+      "id": "rss-d1efc255899d9b86f7ef",
+      "title": "長輩健保費政府代繳！13縣市免申請、全年可省近萬元，嘉義市補助門檻大降15歲",
+      "source": "數位時代",
+      "publisher_feed": "主流媒體相關議題索引",
+      "source_kind": "Google新聞索引",
+      "published": "2026-10-16T07:00:00Z",
+      "captured": "2026-12-04T21:08:26.890616Z",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOUY3TGF1ZDNFUnRPOUIyM21ISy1Jd20wNEg2RUR6cmtzb2czMVVyOUJfNEtRVHVEZmpnQ09zNFJLSWhPMVJLb1duamdkdFZmNUZoM1FhbHF2a0dHQ3Q0cWhUUGN2cHhLQmNKRzBhcW5kWWtBcjZELThLUkxfbmhwRVBESjNUSlI4?oc=5",
+      "summary": "長輩健保費政府代繳！13縣市免申請、全年可省近萬元，嘉義市補助門檻大降15歲 數位時代",
+      "category": "健保保費與財務",
+      "topic": "健保保費與財務",
+      "risk": "中",
+      "verification": "待查證",
+      "response": "待評估",
+      "law": "",
+      "stakeholders": "",
+      "linkage": "涉及健保基金收入、保險費負擔及政府預算，需區分基金與公務預算。",
       "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
       "note": "",
       "draft": ""
@@ -21735,12 +21823,12 @@
     },
     {
       "name": "居留與依親政策索引",
-      "count": 43,
+      "count": 100,
       "error": ""
     },
     {
       "name": "主流媒體相關議題索引",
-      "count": 48,
+      "count": 100,
       "error": ""
     }
   ],
