@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:07:51.626905Z",
+  "generated_at": "2026-12-05T21:05:09.548333Z",
   "records": [
     {
       "id": "rss-979c8d9593805f21526e",
@@ -22055,6 +22055,28 @@
       "captured": "2026-12-04T21:08:26.890616Z",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOUY3TGF1ZDNFUnRPOUIyM21ISy1Jd20wNEg2RUR6cmtzb2czMVVyOUJfNEtRVHVEZmpnQ09zNFJLSWhPMVJLb1duamdkdFZmNUZoM1FhbHF2a0dHQ3Q0cWhUUGN2cHhLQmNKRzBhcW5kWWtBcjZELThLUkxfbmhwRVBESjNUSlI4?oc=5",
       "summary": "長輩健保費政府代繳！13縣市免申請、全年可省近萬元，嘉義市補助門檻大降15歲 數位時代",
+      "category": "健保保費與財務",
+      "topic": "健保保費與財務",
+      "risk": "中",
+      "verification": "待查證",
+      "response": "待評估",
+      "law": "",
+      "stakeholders": "",
+      "linkage": "涉及健保基金收入、保險費負擔及政府預算，需區分基金與公務預算。",
+      "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
+      "note": "",
+      "draft": ""
+    },
+    {
+      "id": "rss-267b670056d2a95ff05d",
+      "title": "長輩不用再繳健保費了！16縣市宣布「免申請全額自動代繳」，上路時間資格/ 全台各縣市加碼補助一次看",
+      "source": "風傳媒",
+      "publisher_feed": "主流媒體相關議題索引",
+      "source_kind": "Google新聞索引",
+      "published": "2026-10-16T07:00:00Z",
+      "captured": "2026-12-05T21:05:09.548333Z",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1RS3RfTHV2WG5fSmdSSXJiWm9ZNTc5ZS1fVE9uVGpBcmV3WWVCRlFaQzNfTjE0V2txLTRDVTY1V2FUbEJ0THpGWmdZaXVfdy0x?oc=5",
+      "summary": "長輩不用再繳健保費了！16縣市宣布「免申請全額自動代繳」，上路時間資格/ 全台各縣市加碼補助一次看 風傳媒",
       "category": "健保保費與財務",
       "topic": "健保保費與財務",
       "risk": "中",
