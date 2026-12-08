@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:38:40.398646Z",
+  "generated_at": "2026-12-08T17:25:10.188814Z",
   "records": [
     {
       "id": "rss-88981826a2215454781b",
@@ -24057,6 +24057,28 @@
       "captured": "2026-12-02T02:35:50.198332Z",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYMHo1MVJDX0E2eVo5UnNrREcyck9hNV9pLWU1ejMzNnpybHQ0cHBsdDNnMGFpQVlLZEMyUDVXcWRHc0k5bV8wUUNrbjdOYmEw0gFWQVVfeXFMTThUUmVGMGNtckx0cm0wbnJRYXVMZ1hVS1R4UEM4dWNPcktGUktTaDc1NDF2MjE3TlpDVW9maGk5YVpiWXdaNUlSWGV4aFF0Y1B3b0xiMmc?oc=5",
       "summary": "賴總統宣布明年健保費不漲 明年健保總額將再度破兆 UDN",
+      "category": "健保保費與財務",
+      "topic": "健保財務與費率",
+      "risk": "中",
+      "verification": "待查證",
+      "response": "待評估",
+      "law": "",
+      "stakeholders": "",
+      "linkage": "涉及健保基金收入、保險費負擔及政府預算，需區分基金與公務預算。",
+      "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
+      "note": "",
+      "draft": ""
+    },
+    {
+      "id": "rss-c5a33c28a2cfe7563916",
+      "title": "賴總統宣布明年健保費不漲 明年健保總額將再度破兆",
+      "source": "udn",
+      "publisher_feed": "主流媒體相關議題索引",
+      "source_kind": "Google新聞索引",
+      "published": "2026-11-01T07:00:00Z",
+      "captured": "2026-12-08T17:25:10.188814Z",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYMHo1MVJDX0E2eVo5UnNrREcyck9hNV9pLWU1ejMzNnpybHQ0cHBsdDNnMGFpQVlLZEMyUDVXcWRHc0k5bV8wUUNrbjdOYmEw0gFWQVVfeXFMTThUUmVGMGNtckx0cm0wbnJRYXVMZ1hVS1R4UEM4dWNPcktGUktTaDc1NDF2MjE3TlpDVW9maGk5YVpiWXdaNUlSWGV4aFF0Y1B3b0xiMmc?oc=5",
+      "summary": "賴總統宣布明年健保費不漲 明年健保總額將再度破兆 udn",
       "category": "健保保費與財務",
       "topic": "健保財務與費率",
       "risk": "中",
