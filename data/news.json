@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:49:03.383206Z",
+  "generated_at": "2026-12-09T21:26:27.658685Z",
   "records": [
     {
       "id": "rss-62bcf27d54693d62e8e0",
@@ -1603,6 +1603,28 @@
       "law": "",
       "stakeholders": "",
       "linkage": "可能涉及藥物給付條件、事前審查及健保財務，須核對正式支付公告。",
+      "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
+      "note": "",
+      "draft": ""
+    },
+    {
+      "id": "rss-b1f87a2d9a87038eea1e",
+      "title": "高屏澎工農漁會健保數位服務助攻會員輕鬆辦- 生活新聞",
+      "source": "PChome Online 新聞",
+      "publisher_feed": "主流媒體相關議題索引",
+      "source_kind": "Google新聞索引",
+      "published": "2026-12-07T13:44:44Z",
+      "captured": "2026-12-09T21:26:27.658685Z",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc1YtaExNcmxFSUNTTzRWajFuX0gyd0E1MmVJZUFjNGcxZFk2cHQyVUFzNzFBel9ITGc5SV9MUWJzNGpBbUZiWlRpZU1XeUJzbXZ1c1RVWGtNSXZMbHVJbjdTd1NQNzlKd2JocDN3RFN5ckY3VzlOWFJlYjl0SDhGb0hrbjBjSkt5bWgzNA?oc=5",
+      "summary": "高屏澎工農漁會健保數位服務助攻會員輕鬆辦- 生活新聞 PChome Online 新聞",
+      "category": "其他政策",
+      "topic": "其他政策",
+      "risk": "中",
+      "verification": "待查證",
+      "response": "待評估",
+      "law": "",
+      "stakeholders": "",
+      "linkage": "需查閱原始內容，再評估是否連動健保制度。",
       "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
       "note": "",
       "draft": ""
@@ -3553,6 +3575,28 @@
       "captured": "2026-12-05T05:21:27.327930Z",
       "url": "https://www.cna.com.tw/news/ahel/202612050047.aspx",
       "summary": "（中央社記者葉素萍台北5日電）健保署12月1日起大幅將肺癌及乳癌新藥給付範圍延伸至早期癌症治療。總統府健康台灣推動委員會副召集人陳志鴻今天表示，今年癌症新藥基金總計100億元，明年將再編列60億元，擴大受惠對象、減輕病友經濟負擔，預估每年新增約1萬名病人受惠。",
+      "category": "藥品與特材給付",
+      "topic": "藥品與特材給付",
+      "risk": "中",
+      "verification": "待查證",
+      "response": "待評估",
+      "law": "",
+      "stakeholders": "",
+      "linkage": "可能涉及藥物給付條件、事前審查及健保財務，須核對正式支付公告。",
+      "analysis": "系統規則初判；尚未閱讀全文或核對官方原文。",
+      "note": "",
+      "draft": ""
+    },
+    {
+      "id": "rss-f4a788c6c931b5c61ebd",
+      "title": "民眾恐買不到！防中風藥普栓達「藥價砍7成」湧缺貨潮 健保署回應了 | 三立新聞網",
+      "source": "LINE TODAY",
+      "publisher_feed": "主流媒體相關議題索引",
+      "source_kind": "Google新聞索引",
+      "published": "2026-12-05T02:29:40Z",
+      "captured": "2026-12-09T21:26:27.658685Z",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yMWNsZEZmZ1kwTTJ6MHJFUjVibDNtaW1uMnVZWnlkd3ZzdEZkZTNLZlFRdXZWUkZwUENTM0hieDhLeFE0MmVQb1hUWHJjcXlMcndPaC13?oc=5",
+      "summary": "民眾恐買不到！防中風藥普栓達「藥價砍7成」湧缺貨潮 健保署回應了 | 三立新聞網 LINE TODAY",
       "category": "藥品與特材給付",
       "topic": "藥品與特材給付",
       "risk": "中",
@@ -26030,7 +26074,7 @@
     },
     {
       "name": "主流媒體相關議題索引",
-      "count": 0,
+      "count": 100,
       "error": ""
     }
   ],
