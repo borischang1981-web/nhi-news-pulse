@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T21:29:24.440592Z",
+  "generated_at": "2026-12-16T01:29:09.882986Z",
   "records": [
     {
       "id": "rss-86e6099a6aba5f16a3cf",
@@ -26450,28 +26450,28 @@
     },
     {
       "name": "健保署公告索引",
-      "count": 100,
-      "error": ""
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "name": "立法院相關議案索引",
-      "count": 100,
-      "error": ""
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "name": "勞動與工資政策索引",
-      "count": 100,
-      "error": ""
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "name": "居留與依親政策索引",
-      "count": 100,
-      "error": ""
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "name": "主流媒體相關議題索引",
-      "count": 100,
-      "error": ""
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
   "notice": "RSS metadata only; no full-text scraping or automatic fact-checking."
